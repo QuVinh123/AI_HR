@@ -1,0 +1,37 @@
+# Local data, resumes and training artifacts
+data/
+saved_models/
+outputs/
+checkpoints/
+models/
+uploads/
+*.pdf
+*.docx
+*.doc
+*.json
+*.csv
+!results/*.csv
+*.parquet
+*.zip
+*.joblib
+*.pkl
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.ckpt
+*.xlsx
+*.txt
+!requirements.txt
+# Local environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store

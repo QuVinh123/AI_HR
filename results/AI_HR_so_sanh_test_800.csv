@@ -1,0 +1,3 @@
+﻿Model,Test cohort,Validation triplets,Validation correct,Validation Triplet Acc (%),Test triplets,Test correct,Test Triplet Acc (%)
+Career Domain Ranker,Unseen CV and JD,372,266,71.51,800,557,69.62
+LinearSVC with short JD text,Unseen CV and JD,372,288,77.42,800,607,75.88

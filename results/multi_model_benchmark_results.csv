@@ -1,0 +1,6 @@
+Model,Status,Triplet Acc (%),Avg Margin,F1-Score (%),ROC-AUC,Latency (ms/CV)
+Fine-Tuned SBERT all-MiniLM-L6-v2,Fine-Tuned (Hard Negatives),70.08,0.0745,68.5,0.6921,110.18
+Fine-Tuned BGE Small en-v1.5,Fine-Tuned (Hard Negatives),68.03,0.0562,67.14,0.6597,151.91
+Pre-trained SBERT all-mpnet-base-v2,Zero-Shot (Pre-trained),48.59,-0.0052,63.62,0.4882,528.48
+Pre-trained SBERT all-MiniLM-L6-v2,Zero-Shot (Pre-trained),46.04,-0.0084,63.62,0.483,50.46
+Pre-trained BGE Small en-v1.5,Zero-Shot (Pre-trained),45.78,-0.0093,63.44,0.4646,143.8

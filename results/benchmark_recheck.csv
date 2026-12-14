@@ -1,0 +1,4 @@
+Model,Triplet Acc (%),Tie (%),ROC-AUC,Validation Threshold,Accuracy (val threshold) (%),F1-Score (%),Precision (%),Recall (%)
+TF-IDF + Cosine,17.35,0.0,0.2381,0.01168008424297507,50.0,66.67,50.0,100.0
+Okapi BM25,36.99,0.0,0.3976,37.91850017393907,49.74,66.03,49.87,97.7
+Pre-trained SBERT all-MiniLM-L6-v2,39.29,0.0,0.4111,0.18019750714302063,49.11,65.81,49.55,97.96
